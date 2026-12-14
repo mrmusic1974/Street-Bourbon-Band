@@ -31,7 +31,8 @@
   .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
   .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,35,63,.72) 0%,rgba(16,35,63,.25) 42%,rgba(16,35,63,.55) 78%,rgba(16,35,63,.92) 100%)}
   .hero .inner{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:3.2rem 1.2rem 3.6rem;text-align:center}
-  .logo{width:min(330px,74vw);margin:0 auto .2rem;display:block;mix-blend-mode:screen;filter:drop-shadow(0 3px 12px rgba(0,0,0,.55))}
+  .logo{width:min(330px,74vw);margin:0 auto .6rem;display:block;background:rgba(247,236,210,.95);
+        border:3px solid var(--gold);border-radius:20px;padding:16px 20px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
   .hero .tagline{font-size:clamp(1.7rem,5.4vw,2.9rem);color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.65);margin:.2rem 0 .4rem}
   .hero p.lead{max-width:640px;margin:0 auto 1.6rem;font-size:clamp(1rem,2.6vw,1.18rem);text-shadow:0 1px 8px rgba(0,0,0,.7)}
   .hero p.lead strong{color:var(--gold-light)}
@@ -137,7 +138,7 @@
 
 
     <article class="card">
-      <div class="art art-christmas"><div class="big script">We Wish You<br>🎄</div></div>
+      <img class="cover" id="coverWeWishImg" alt="Omslagsbild för julsingeln We Wish You med Street Bourbon Band på scen i blått juljus">
       <div class="body">
         <div class="kicker">Julsingel · 1 december 2026</div>
         <h3>We Wish You</h3>
@@ -145,13 +146,14 @@
            <strong>1 000 lyssningar på Spotify före jul</strong>!</p>
         <div class="goal">🎯 Mål: 1 000 Spotify-lyssningar före jul — varje spelning räknas.</div>
         <div class="links">
-          <a class="btn btn-spotify" href="https://open.spotify.com/artist/4i4mIpZmBw7uiy74Crb878" target="_blank" rel="noopener">Lyssna på Spotify</a>
+          <a class="btn btn-spotify" href="https://open.spotify.com/album/34oBrSHPCD9T4X6gmDdwEd" target="_blank" rel="noopener">Lyssna på Spotify</a>
+          <a class="btn btn-youtube" href="https://www.youtube.com/watch?v=-ezoitGykow" target="_blank" rel="noopener">Se på YouTube</a>
         </div>
       </div>
     </article>
 
     <article class="card">
-      <div class="art art-love"><div class="big script">Tills döden<br>skiljer oss åt</div></div>
+      <img class="cover" id="coverTillsImg" alt="Omslagsbild för singeln Tills döden skiljer oss åt med bandet i svarta kostymer">
       <div class="body">
         <div class="kicker">Singel</div>
         <h3>Tills döden skiljer oss åt</h3>
@@ -159,19 +161,21 @@
            precis som bandet och publiken.</p>
         <div class="links">
           <a class="btn btn-spotify" href="https://open.spotify.com/track/3oqOzLimbQvn8wsA0WHXvn" target="_blank" rel="noopener">Lyssna på Spotify</a>
+          <a class="btn btn-youtube" href="https://www.youtube.com/watch?v=as681vO-Hlo" target="_blank" rel="noopener">Se på YouTube</a>
         </div>
       </div>
     </article>
 
     <article class="card">
-      <div class="art art-album"><div class="big display">The<br>Bourbon<br>Way</div></div>
+      <img class="cover" id="coverBourbonWayImg" alt="Omslagsbild för albumet The Bourbon Way med en elgitarr i sepia">
       <div class="body">
         <div class="kicker">Album · 2019</div>
         <h3>The Bourbon Way</h3>
         <p>Albumet som släpptes till Street Bourbon Day 2019 — bandets egna låtar,
            vägen vi gått och sättet vi gör det på.</p>
         <div class="links">
-          <a class="btn btn-spotify" href="https://open.spotify.com/album/34oBrSHPCD9T4X6gmDdwEd" target="_blank" rel="noopener">Albumet på Spotify</a>
+          <a class="btn btn-spotify" href="https://open.spotify.com/album/3wPl3AjKTmEORhPWU7NNHj" target="_blank" rel="noopener">Albumet på Spotify</a>
+          <a class="btn btn-youtube" href="https://www.youtube.com/watch?v=q1j6kcJKSao" target="_blank" rel="noopener">YouTube: Doin’ it the Bourbon Way</a>
           <a class="btn btn-blue" href="https://open.spotify.com/artist/4i4mIpZmBw7uiy74Crb878" target="_blank" rel="noopener">All vår musik</a>
         </div>
       </div>
@@ -229,7 +233,7 @@
 <footer>
   <div class="script">Vi ses där ute!</div>
   <p style="margin:.4rem 0"><a href="https://www.youtube.com/@streetbourbonband6009" target="_blank" rel="noopener" style="color:inherit">YouTube: @streetbourbonband6009</a> · <a href="https://open.spotify.com/artist/4i4mIpZmBw7uiy74Crb878" target="_blank" rel="noopener" style="color:inherit">Spotify</a></p>
-  <small>© 2026 Street Bourbon Band · Varberg · v1.1</small>
+  <small>© 2026 Street Bourbon Band · Varberg · v1.2</small>
 </footer>
 
 <script src="assets.js"></script>
@@ -237,6 +241,9 @@
   if (window.SBB_IMAGES) {
     document.getElementById('heroImg').src = window.SBB_IMAGES.hero;
     document.getElementById('logoImg').src = window.SBB_IMAGES.logo;
+    document.getElementById('coverWeWishImg').src = window.SBB_IMAGES.coverWeWish;
+    document.getElementById('coverTillsImg').src = window.SBB_IMAGES.coverTills;
+    document.getElementById('coverBourbonWayImg').src = window.SBB_IMAGES.coverBourbonWay;
   }
 </script>
 </body>

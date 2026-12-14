@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Street Bourbon Band — Varberg</title>
-<meta name="description" content="Street Bourbon Band från Varberg. Underhållningsband med egna låtar — 40 år 2026. Lyssna på Where You Go We Go och We Wish You, boka bandet till er fest.">
+<meta name="description" content="Street Bourbon Band från Varberg. Underhållningsband med egna låtar — 40 år 2026. Lyssna på We Wish You och Tills döden skiljer oss åt, boka bandet till er fest.">
 <style>
   :root{
     --blue:#1b3a6b; --blue-deep:#10233f; --blue-sky:#2a5aa8;
@@ -31,8 +31,7 @@
   .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
   .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,35,63,.72) 0%,rgba(16,35,63,.25) 42%,rgba(16,35,63,.55) 78%,rgba(16,35,63,.92) 100%)}
   .hero .inner{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:3.2rem 1.2rem 3.6rem;text-align:center}
-  .badge{width:min(340px,78vw);margin:0 auto .4rem;filter:drop-shadow(0 3px 10px rgba(0,0,0,.55))}
-  .badge text{fill:var(--cream);font-family:Georgia,'Times New Roman',serif;font-weight:900}
+  .logo{width:min(330px,74vw);margin:0 auto .2rem;display:block;mix-blend-mode:screen;filter:drop-shadow(0 3px 12px rgba(0,0,0,.55))}
   .hero .tagline{font-size:clamp(1.7rem,5.4vw,2.9rem);color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.65);margin:.2rem 0 .4rem}
   .hero p.lead{max-width:640px;margin:0 auto 1.6rem;font-size:clamp(1rem,2.6vw,1.18rem);text-shadow:0 1px 8px rgba(0,0,0,.7)}
   .hero p.lead strong{color:var(--gold-light)}
@@ -67,6 +66,7 @@
   .card img.cover{width:100%;aspect-ratio:1;object-fit:cover;display:block}
   .card .art{aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.4rem;color:var(--cream)}
   .art-christmas{background:radial-gradient(circle at 50% 18%,#f7d774 0 26px,transparent 27px),linear-gradient(180deg,#123a2a,#1d5c3d 60%,#123a2a)}
+  .art-love{background:radial-gradient(circle at 50% 22%,var(--gold-light) 0 24px,transparent 25px),linear-gradient(160deg,#5b1f2e,#10233f 75%)}
   .art-album{background:radial-gradient(circle at 78% 20%,var(--gold-light) 0 30px,transparent 31px),linear-gradient(160deg,var(--blue-sky),var(--blue-deep) 70%)}
   .card .art .big{font-size:2rem;line-height:1.25;text-shadow:0 2px 10px rgba(0,0,0,.5)}
   .card .body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
@@ -120,18 +120,10 @@
   <img class="bg" id="heroImg" alt="Street Bourbon Band spelar inför en stor glad publik i Varberg i gyllene kvällsljus">
   <div class="shade"></div>
   <div class="inner">
-    <svg class="badge" viewBox="0 0 400 270" role="img" aria-label="Street Bourbon Band">
-      <defs>
-        <path id="arcTop" d="M 40,150 A 165,165 0 0 1 360,150" fill="none"/>
-        <path id="arcBottom" d="M 70,168 A 150,150 0 0 0 330,168" fill="none"/>
-      </defs>
-      <text font-size="52" letter-spacing="6"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">STREET</textPath></text>
-      <text x="200" y="168" font-size="56" letter-spacing="4" text-anchor="middle">BOURBON</text>
-      <text font-size="50" letter-spacing="10"><textPath href="#arcBottom" startOffset="50%" text-anchor="middle">BAND</textPath></text>
-    </svg>
-    <div class="tagline script">Where you go, we go!</div>
+    <img class="logo" id="logoImg" alt="Street Bourbon Band — bandets logotyp">
+    <div class="tagline script">Fyrtio år av glädje!</div>
     <p class="lead">Underhållningsbandet från <strong>Varberg</strong> — med egna låtar, hattar, västar
-      och en publik som sjunger med. <strong>2026 firar vi 40 år</strong> på scenen.</p>
+      och en publik som sjunger med. <strong>2026 firar vi 40 år</strong> på scenen.<br>Ny singel på väg i mellandagarna — <strong>26 december</strong> 🎶</p>
     <a class="btn btn-gold" href="#musik">▶ Lyssna på senaste släppet</a>
     <a class="btn btn-outline" href="#boka">Boka oss</a>
   </div>
@@ -143,31 +135,30 @@
   <div class="sub script">färskaste först</div>
   <div class="cards">
 
-    <article class="card">
-      <img class="cover" id="coverImg" alt="Omslaget till singeln Where You Go We Go — bandet inför publiken i Varberg">
-      <div class="body">
-        <div class="kicker">Senaste singeln · 11 december 2026</div>
-        <h3>Where You Go We Go</h3>
-        <p>En kärleksförklaring till publiken som följt oss genom åren — vart ni än går, går vi.
-           Inspelad med hjärtat i Varberg och blicken mot sommaren.</p>
-        <div class="links">
-          <a class="btn btn-spotify" href="https://open.spotify.com/track/7rtSFw6U7JVFrJqwAG9fOw" target="_blank" rel="noopener">Spotify</a>
-          <a class="btn btn-apple" href="https://music.apple.com/se/album/where-you-go-we-go-single/6846190709" target="_blank" rel="noopener">Apple Music</a>
-          <a class="btn btn-youtube" href="https://www.youtube.com/watch?v=xvMjnrS2CLo" target="_blank" rel="noopener">YouTube</a>
-        </div>
-      </div>
-    </article>
 
     <article class="card">
       <div class="art art-christmas"><div class="big script">We Wish You<br>🎄</div></div>
       <div class="body">
-        <div class="kicker">Julsingel · 20 november 2026</div>
+        <div class="kicker">Julsingel · 1 december 2026</div>
         <h3>We Wish You</h3>
         <p>Vår julhälsning till er alla. Lägg den i din julspellista och hjälp oss nå
            <strong>1 000 lyssningar på Spotify före jul</strong>!</p>
         <div class="goal">🎯 Mål: 1 000 Spotify-lyssningar före jul — varje spelning räknas.</div>
         <div class="links">
           <a class="btn btn-spotify" href="https://open.spotify.com/artist/4i4mIpZmBw7uiy74Crb878" target="_blank" rel="noopener">Lyssna på Spotify</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="art art-love"><div class="big script">Tills döden<br>skiljer oss åt</div></div>
+      <div class="body">
+        <div class="kicker">Singel</div>
+        <h3>Tills döden skiljer oss åt</h3>
+        <p>En av våra egna låtar — om kärlek som håller, i vått och torrt,
+           precis som bandet och publiken.</p>
+        <div class="links">
+          <a class="btn btn-spotify" href="https://open.spotify.com/track/3oqOzLimbQvn8wsA0WHXvn" target="_blank" rel="noopener">Lyssna på Spotify</a>
         </div>
       </div>
     </article>
@@ -199,25 +190,20 @@
         <p>Street Bourbon Band är Varbergs eget underhållningsband — ett band med egna låtar
            och ett större koncept. I hatt, väst och vit skjorta har vi fyllt gator, parker och
            teatrar med musik och allsång i fyra decennier.</p>
-        <p>Varje sommar samlas vi och publiken till <strong>Street Bourbon Day</strong>, där musiken
-           också gör gott: 2022 samlade dagen in rekordbeloppet <strong>251 146 kronor</strong> till
-           Barncancerfonden och Almers hus. 2025 tillägnade vi publiken en helt ny låt —
-           för det är ni som är bandets femte medlem.</p>
-        <p>2026 spelar vi som Street Bourbon Combo: fyra vänner, samma glädje, nya låtar.
-           Where you go — we go.</p>
+        <p>Under många somrar har vi och publiken samlats till <strong>Bourbon Day</strong>, där musiken
+           också gjort gott: 2026 samlade dagen in <strong>ca 355 000 kronor</strong> till
+           Barncancerfonden och Almers hus — och genom åren har det blivit över 2,5 miljoner kronor.
+           2025 tillägnade vi publiken en helt ny låt, för det är ni som är bandets femte medlem.</p>
+        <p>Bourbon Day i den tappning den har varit är nu över — den sista var 2026.
+           Men vi har planer och idéer till nästa sommar, då det kan hända något nytt.
+           Håll utkik, så ses vi där ute!</p>
       </div>
       <div class="stats">
         <div class="stat"><div class="num">40 år</div><div class="lbl">på scenen 2026</div></div>
-        <div class="stat"><div class="num">251 146 kr</div><div class="lbl">insamlat till Barncancerfonden/Almers hus 2022</div></div>
-        <div class="stat"><div class="num">Varberg</div><div class="lbl">hemmaplan sedan starten</div></div>
+        <div class="stat"><div class="num">ca 355 000 kr</div><div class="lbl">insamlat till Barncancerfonden/Almers hus 2026</div></div>
+        <div class="stat"><div class="num">2,5 milj.+</div><div class="lbl">kronor insamlade till Almers hus genom åren</div></div>
         <div class="stat"><div class="num">2 000</div><div class="lbl">vänner i Facebookgruppen</div></div>
       </div>
-    </div>
-    <div class="members">
-      <div class="member"><div class="hat">🎩</div><div class="name">Johan Lindeberg</div><div class="nick">”Bob”</div></div>
-      <div class="member"><div class="hat">🎩</div><div class="name">Klas Löfgren</div><div class="nick">&nbsp;</div></div>
-      <div class="member"><div class="hat">🎩</div><div class="name">Malte Johansson</div><div class="nick">&nbsp;</div></div>
-      <div class="member"><div class="hat">🎩</div><div class="name">Ola</div><div class="nick">&nbsp;</div></div>
     </div>
   </section>
 </div>
@@ -231,25 +217,26 @@
      och en publik som går hem gladare än den kom.</p>
   <div class="box">
     <div class="script">Hör av dig till oss!</div>
-    <p style="margin-top:.6rem">Boka Street Bourbon Band genom att skriva till oss i vår
-       <strong>Facebookgrupp ”Street Bourbon Band”</strong> — där finns vi, publiken och
-       de senaste nyheterna. Berätta om ert evenemang så återkommer vi.</p>
+    <p style="margin-top:.6rem">Vid bokning, maila <strong>Klas Löfgren</strong> på
+       <a href="mailto:klas.lofgren@live.com">klas.lofgren@live.com</a> och berätta om ert
+       evenemang så återkommer vi. Du hittar oss också i Facebookgruppen ”Street Bourbon Band”.</p>
+    <a class="btn btn-gold" href="mailto:klas.lofgren@live.com?subject=Bokning%20av%20Street%20Bourbon%20Band">✉️ Maila Klas för bokning</a>
     <a class="btn btn-blue" href="https://open.spotify.com/artist/4i4mIpZmBw7uiy74Crb878" target="_blank" rel="noopener">Lyssna på oss först 🎧</a>
     <a class="btn btn-youtube" href="https://www.youtube.com/@streetbourbonband6009" target="_blank" rel="noopener">Se oss på YouTube ▶</a>
   </div>
 </section>
 
 <footer>
-  <div class="script">Where you go, we go</div>
+  <div class="script">Vi ses där ute!</div>
   <p style="margin:.4rem 0"><a href="https://www.youtube.com/@streetbourbonband6009" target="_blank" rel="noopener" style="color:inherit">YouTube: @streetbourbonband6009</a> · <a href="https://open.spotify.com/artist/4i4mIpZmBw7uiy74Crb878" target="_blank" rel="noopener" style="color:inherit">Spotify</a></p>
-  <small>© 2026 Street Bourbon Band · Varberg</small>
+  <small>© 2026 Street Bourbon Band · Varberg · v1.1</small>
 </footer>
 
 <script src="assets.js"></script>
 <script>
   if (window.SBB_IMAGES) {
     document.getElementById('heroImg').src = window.SBB_IMAGES.hero;
-    document.getElementById('coverImg').src = window.SBB_IMAGES.cover;
+    document.getElementById('logoImg').src = window.SBB_IMAGES.logo;
   }
 </script>
 </body>
